@@ -335,3 +335,12 @@ cargo publish -p spec-stream-server
 ## 📄 License
 
 Dual-licensed under MIT and Apache-2.0.
+
+---
+
+## Engineered by Glastor
+
+Built and maintained by **[Glastor](https://glastor.es)** — Rust Systems Engineering & High-Throughput Runtimes (@glastor-core).
+
+- **Website & B2B Rust Consulting:** [glastor.es](https://glastor.es) · [English Overview](https://glastor.es/en)
+- **Engineering RFDs:** [glastor.es/recursos](https://glastor.es/recursos)
